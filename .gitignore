@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Carpetas de salida y prueba (no las subimos, se generan solas)
+resultados/
+pdfs_entrada/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos temporales
+*.tmp
+*.log
